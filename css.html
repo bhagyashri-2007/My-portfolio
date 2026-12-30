@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY INTRODUCTION</title>
+    <style>body{
+         background-image: linear-gradient(to top, rgb(43, 156, 193) , white );
+    }
+    div{background-color: cornflowerblue;
+        padding-top: 5%;
+        padding-left: 5%;
+        padding-right: 5%;
+        text-align: center;
+        }
+       .center-img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%; /* Prevents image from overflowing on small screens */
+    height: auto;
+    border: 1cm solid;
+    border-color: black;
+}
+h3{ padding-left: 6cm;
+    padding-right: 2cm;
+}
+p{ text-align: justify;
+    padding-left: 4cm;
+    padding-right: 2cm;
+}
+a{
+    align-items: center;
+    border: 0.5cm;
+    background-color: rgb(1, 6, 11);
+    text-decoration: double;
+}
+.reveal {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: all 1s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+    
+    </style>
+    
+    
+</head>
+<>
+    <div class="reveal"><h1>BHAGYASHRI DEHANKAR</h1></div>
+    
+    <img src="aigirl.webp" alt="girl" height="300" width="300" class="center-img reveal">
+    <h3 class="reveal"><b>H</b>i, I am Bhagyashri pradip dehankar. <br>
+   Computer Engineering Student | Aspiring Software Developer | Tech Enthusiast
+   <br></h3>
+
+<p class="reveal"><h3>I'm a second-year Computer Engineering student passionate about technology, programming, and problem-solving. I enjoy exploring new technologies, learning programming languages, and turning creative ideas into practical solutions.
+
+Currently, I'm building my foundation in software development, web technologies, and computer science while working on projects that help me improve my technical and problem-solving skills.
+
+I'm always curious to learn, experiment, and challenge myself with new opportunities. My goal is to grow as a developer, gain real-world experience, and create innovative solutions that make a difference.
+
+**Welcome to my portfolio! Explore my journey, skills, and projects as I continue learning and growing in the world of technology.
+        </h3></p>
+</div>
+<a href="index.html" class="reveal" >GO BACK</a>
+<script>
+
+const elements = document.querySelectorAll(
+    "div, img, h3, p, a"
+);
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("active");
+
+        } else {
+
+            entry.target.classList.remove("active");
+
+        }
+
+    });
+
+}, {
+    threshold: 0.15
+});
+
+elements.forEach((element) => {
+
+    element.classList.add("reveal");
+
+    observer.observe(element);
+
+});
+</script>
+
+
+</body>
+</html>

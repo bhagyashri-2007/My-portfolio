@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My projects</title>
+</head>
+<style>
+    body{
+        background-image: linear-gradient(to top, lightblue, white);
+    }
+* {
+  box-sizing: border-box;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: calc(25% - 20px);
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+@media only screen and (max-width: 768px) {
+  div.gallery-item {
+    width: calc(50% - 20px);
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  div.gallery-item {
+    width: calc(100% - 20px);
+  }
+}
+</style>
+</head>
+<body>
+
+<h2>My Certifications</h2>
+
+
+<div class="gallery">
+
+<div class="gallery-item">
+  <a target="_blank" href="udemy.jpeg">
+    <img src="udemy.jpeg" alt="Udemy certificate" width="600" height="400">
+  </a>
+  <div class="desc">Udemy certificate</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="c1.png">
+    <img src="c1.png" alt="c1" width="600" height="400">
+  </a>
+  <div class="desc">Gemini certificate</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="c2.png">
+    <img src="c2.png" alt="Northern Lights" width="600" height="400">
+  </a>
+  <div class="desc">Data visualization certificates</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="c3.png">
+    <img src="c3.png" alt="Mountains" width="600" height="400">
+  </a>
+  <div class="desc">english bolo certificate</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="c4.png">
+    <img src="c4.png" alt="Mountains" width="600" height="400">
+  </a>
+  <div class="desc">AWS session certificate</div>
+</div>
+</div>
+<a href="index.html">Go back</a>
+
+</html>
